@@ -1,0 +1,30 @@
+{
+    "python.testing.pytestArgs": [
+        "Clinic Project"
+    ],
+    "python.testing.unittestEnabled": false,
+    "python.testing.pytestEnabled": true,
+    "python.analysis.extraPaths": [
+        "./ClinicAI"
+    ],
+    "sqltools.connections": [
+        {
+            "connectionTimeout": 15,
+            "mssqlOptions": {
+                "appName": "SQLTools",
+                "useUTC": true,
+                "encrypt": false,
+                "trustServerCertificate": true
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 1433,
+            "driver": "MSSQL",
+            "name": "server Connection",
+            "database": "ClinicApp",
+            "username": "sa",
+            "password": "Clinic_Secret_Pass_2024!"
+        }
+    ]
+}

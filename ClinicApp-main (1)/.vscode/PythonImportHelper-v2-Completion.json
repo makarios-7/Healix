@@ -1,0 +1,535 @@
+[
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "lru_cache",
+        "importPath": "functools",
+        "description": "functools",
+        "isExtraImport": true,
+        "detail": "functools",
+        "documentation": {}
+    },
+    {
+        "label": "BaseSettings",
+        "importPath": "pydantic_settings",
+        "description": "pydantic_settings",
+        "isExtraImport": true,
+        "detail": "pydantic_settings",
+        "documentation": {}
+    },
+    {
+        "label": "SettingsConfigDict",
+        "importPath": "pydantic_settings",
+        "description": "pydantic_settings",
+        "isExtraImport": true,
+        "detail": "pydantic_settings",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "logging",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "logging",
+        "description": "logging",
+        "detail": "logging",
+        "documentation": {}
+    },
+    {
+        "label": "sys",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys",
+        "description": "sys",
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "asynccontextmanager",
+        "importPath": "contextlib",
+        "description": "contextlib",
+        "isExtraImport": true,
+        "detail": "contextlib",
+        "documentation": {}
+    },
+    {
+        "label": "FastAPI",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Header",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPException",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "status",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Depends",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPException",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Request",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "status",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "CORSMiddleware",
+        "importPath": "fastapi.middleware.cors",
+        "description": "fastapi.middleware.cors",
+        "isExtraImport": true,
+        "detail": "fastapi.middleware.cors",
+        "documentation": {}
+    },
+    {
+        "label": "pickle",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "pickle",
+        "description": "pickle",
+        "detail": "pickle",
+        "documentation": {}
+    },
+    {
+        "label": "joblib",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "joblib",
+        "description": "joblib",
+        "detail": "joblib",
+        "documentation": {}
+    },
+    {
+        "label": "numpy",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "numpy",
+        "description": "numpy",
+        "detail": "numpy",
+        "documentation": {}
+    },
+    {
+        "label": "pandas",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "pandas",
+        "description": "pandas",
+        "detail": "pandas",
+        "documentation": {}
+    },
+    {
+        "label": "Enum",
+        "importPath": "enum",
+        "description": "enum",
+        "isExtraImport": true,
+        "detail": "enum",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "Field",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "model_validator",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "requests",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "requests",
+        "description": "requests",
+        "detail": "requests",
+        "documentation": {}
+    },
+    {
+        "label": "json",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "json",
+        "description": "json",
+        "detail": "json",
+        "documentation": {}
+    },
+    {
+        "label": "Settings",
+        "kind": 6,
+        "importPath": "ClinicApp-main.ClinicAI.app.config",
+        "description": "ClinicApp-main.ClinicAI.app.config",
+        "peekOfCode": "class Settings(BaseSettings):\n    app_name: str = \"ClinicAI Disease Prediction API\"\n    app_version: str = \"1.0.0\"\n    debug: bool = False\n    # Directory where trained .pkl model files live (models/ next to ClinicAI/)\n    models_dir: str = os.path.join(\n        os.path.dirname(__file__), \"..\", \"models\"\n    )\n    # CORS – tighten in production\n    allowed_origins: list[str] = [\"*\"]",
+        "detail": "ClinicApp-main.ClinicAI.app.config",
+        "documentation": {}
+    },
+    {
+        "label": "get_settings",
+        "kind": 2,
+        "importPath": "ClinicApp-main.ClinicAI.app.config",
+        "description": "ClinicApp-main.ClinicAI.app.config",
+        "peekOfCode": "def get_settings() -> Settings:\n    return Settings()",
+        "detail": "ClinicApp-main.ClinicAI.app.config",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "ClinicApp-main.ClinicAI.app.main",
+        "description": "ClinicApp-main.ClinicAI.app.main",
+        "peekOfCode": "logger = logging.getLogger(\"clinicai\")\n# ── Settings ───────────────────────────────────────────────────────────────\nsettings = get_settings()\nif settings.debug:\n    logging.getLogger().setLevel(logging.DEBUG)\n# ── Lifespan ───────────────────────────────────────────────────────────────\n@asynccontextmanager\nasync def lifespan(app: FastAPI):\n    logger.info(\"=== ClinicAI starting up ===\")\n    app.state.settings = settings",
+        "detail": "ClinicApp-main.ClinicAI.app.main",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "kind": 5,
+        "importPath": "ClinicApp-main.ClinicAI.app.main",
+        "description": "ClinicApp-main.ClinicAI.app.main",
+        "peekOfCode": "settings = get_settings()\nif settings.debug:\n    logging.getLogger().setLevel(logging.DEBUG)\n# ── Lifespan ───────────────────────────────────────────────────────────────\n@asynccontextmanager\nasync def lifespan(app: FastAPI):\n    logger.info(\"=== ClinicAI starting up ===\")\n    app.state.settings = settings\n    registry = ModelRegistry(models_dir=settings.models_dir)\n    loaded   = registry.load_all()",
+        "detail": "ClinicApp-main.ClinicAI.app.main",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "kind": 5,
+        "importPath": "ClinicApp-main.ClinicAI.app.main",
+        "description": "ClinicApp-main.ClinicAI.app.main",
+        "peekOfCode": "app = FastAPI(\n    title=settings.app_name,\n    version=settings.app_version,\n    description=(\n        \"Internal AI micro-service for ClinicApp.  \\n\"\n        \"Exposes disease prediction (diabetes · heart · kidney) trained with XGBoost.  \\n\"\n        \"Called exclusively by the .NET backend — not exposed publicly.\"\n    ),\n    lifespan=lifespan,\n    docs_url=\"/docs\",",
+        "detail": "ClinicApp-main.ClinicAI.app.main",
+        "documentation": {}
+    },
+    {
+        "label": "ModelRegistry",
+        "kind": 6,
+        "importPath": "ClinicApp-main.ClinicAI.app.model_registry",
+        "description": "ClinicApp-main.ClinicAI.app.model_registry",
+        "peekOfCode": "class ModelRegistry:\n    def __init__(self, models_dir: str):\n        self._dir = os.path.abspath(models_dir)\n        self._models: dict[str, object] = {}\n    # ── Public API ──────────────────────────────────────────────────────────\n    def load_all(self) -> list[str]:\n        \"\"\"Load models from disk (.pkl or .joblib). Call once at startup.\"\"\"\n        loaded = []\n        for disease in SUPPORTED_DISEASES:\n            # Check for .pkl first (user preference), then .joblib",
+        "detail": "ClinicApp-main.ClinicAI.app.model_registry",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "ClinicApp-main.ClinicAI.app.model_registry",
+        "description": "ClinicApp-main.ClinicAI.app.model_registry",
+        "peekOfCode": "logger = logging.getLogger(\"clinicai\")\nSUPPORTED_DISEASES = [\"diabetes\", \"heart\", \"kidney\"]\nclass ModelRegistry:\n    def __init__(self, models_dir: str):\n        self._dir = os.path.abspath(models_dir)\n        self._models: dict[str, object] = {}\n    # ── Public API ──────────────────────────────────────────────────────────\n    def load_all(self) -> list[str]:\n        \"\"\"Load models from disk (.pkl or .joblib). Call once at startup.\"\"\"\n        loaded = []",
+        "detail": "ClinicApp-main.ClinicAI.app.model_registry",
+        "documentation": {}
+    },
+    {
+        "label": "SUPPORTED_DISEASES",
+        "kind": 5,
+        "importPath": "ClinicApp-main.ClinicAI.app.model_registry",
+        "description": "ClinicApp-main.ClinicAI.app.model_registry",
+        "peekOfCode": "SUPPORTED_DISEASES = [\"diabetes\", \"heart\", \"kidney\"]\nclass ModelRegistry:\n    def __init__(self, models_dir: str):\n        self._dir = os.path.abspath(models_dir)\n        self._models: dict[str, object] = {}\n    # ── Public API ──────────────────────────────────────────────────────────\n    def load_all(self) -> list[str]:\n        \"\"\"Load models from disk (.pkl or .joblib). Call once at startup.\"\"\"\n        loaded = []\n        for disease in SUPPORTED_DISEASES:",
+        "detail": "ClinicApp-main.ClinicAI.app.model_registry",
+        "documentation": {}
+    },
+    {
+        "label": "preprocess",
+        "kind": 2,
+        "importPath": "ClinicApp-main.ClinicAI.app.preprocessing",
+        "description": "ClinicApp-main.ClinicAI.app.preprocessing",
+        "peekOfCode": "def preprocess(raw: dict, disease: str) -> pd.DataFrame:\n    \"\"\"\n    Convert a raw API-request dict into a single-row DataFrame\n    ready for `pipeline.predict()`.\n    \"\"\"\n    features = DISEASE_FEATURES[disease]\n    # Build row with only the expected columns (missing → None → NaN)\n    row = {feat: raw.get(feat) for feat in features}\n    df = pd.DataFrame([row])\n    if disease == \"diabetes\":",
+        "detail": "ClinicApp-main.ClinicAI.app.preprocessing",
+        "documentation": {}
+    },
+    {
+        "label": "classify_risk",
+        "kind": 2,
+        "importPath": "ClinicApp-main.ClinicAI.app.preprocessing",
+        "description": "ClinicApp-main.ClinicAI.app.preprocessing",
+        "peekOfCode": "def classify_risk(prob: float) -> tuple[str, str]:\n    \"\"\"Map probability → (risk_level_key, description).\"\"\"\n    if prob < 0.20:\n        return \"low\",      \"No significant indicators detected.\"\n    if prob < 0.50:\n        return \"moderate\", \"Some risk factors present. Consider seeing a doctor.\"\n    if prob < 0.80:\n        return \"high\",     \"Multiple risk factors found. Please see a doctor.\"\n    return   \"very_high\",  \"Strong disease indicators. Please see a doctor immediately.\"",
+        "detail": "ClinicApp-main.ClinicAI.app.preprocessing",
+        "documentation": {}
+    },
+    {
+        "label": "predict",
+        "kind": 2,
+        "importPath": "ClinicApp-main.ClinicAI.app.routes",
+        "description": "ClinicApp-main.ClinicAI.app.routes",
+        "peekOfCode": "def predict(body: PredictionRequest, request: Request) -> PredictionResponse:\n    \"\"\"\n    Predict the probability of **diabetes**, **heart disease**, or **kidney disease**.\n    The `data` object must contain the feature keys for the selected disease\n    (see the request examples and `/docs` for full field lists).\n    \"\"\"\n    disease = body.disease.value\n    registry = request.app.state.registry\n    # 1 — validate model is available\n    try:",
+        "detail": "ClinicApp-main.ClinicAI.app.routes",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "ClinicApp-main.ClinicAI.app.routes",
+        "description": "ClinicApp-main.ClinicAI.app.routes",
+        "peekOfCode": "logger = logging.getLogger(\"clinicai\")\nrouter = APIRouter(prefix=\"/api/v1\")\n# ── Health ─────────────────────────────────────────────────────────────────\n@router.get(\n    \"/health\",\n    response_model=HealthResponse,\n    summary=\"Health check\",\n    tags=[\"Health\"],\n)\nasync def health(request: Request) -> HealthResponse:",
+        "detail": "ClinicApp-main.ClinicAI.app.routes",
+        "documentation": {}
+    },
+    {
+        "label": "router",
+        "kind": 5,
+        "importPath": "ClinicApp-main.ClinicAI.app.routes",
+        "description": "ClinicApp-main.ClinicAI.app.routes",
+        "peekOfCode": "router = APIRouter(prefix=\"/api/v1\")\n# ── Health ─────────────────────────────────────────────────────────────────\n@router.get(\n    \"/health\",\n    response_model=HealthResponse,\n    summary=\"Health check\",\n    tags=[\"Health\"],\n)\nasync def health(request: Request) -> HealthResponse:\n    \"\"\"Returns service status and which models are currently loaded.\"\"\"",
+        "detail": "ClinicApp-main.ClinicAI.app.routes",
+        "documentation": {}
+    },
+    {
+        "label": "DiseaseType",
+        "kind": 6,
+        "importPath": "ClinicApp-main.ClinicAI.app.schemas",
+        "description": "ClinicApp-main.ClinicAI.app.schemas",
+        "peekOfCode": "class DiseaseType(str, Enum):\n    diabetes = \"diabetes\"\n    heart    = \"heart\"\n    kidney   = \"kidney\"\nclass RiskLevel(str, Enum):\n    low       = \"low\"\n    moderate  = \"moderate\"\n    high      = \"high\"\n    very_high = \"very_high\"\n# ── Prediction request ─────────────────────────────────────────────────────",
+        "detail": "ClinicApp-main.ClinicAI.app.schemas",
+        "documentation": {}
+    },
+    {
+        "label": "RiskLevel",
+        "kind": 6,
+        "importPath": "ClinicApp-main.ClinicAI.app.schemas",
+        "description": "ClinicApp-main.ClinicAI.app.schemas",
+        "peekOfCode": "class RiskLevel(str, Enum):\n    low       = \"low\"\n    moderate  = \"moderate\"\n    high      = \"high\"\n    very_high = \"very_high\"\n# ── Prediction request ─────────────────────────────────────────────────────\nclass PredictionRequest(BaseModel):\n    disease: DiseaseType = Field(..., description=\"Which disease to predict\")\n    data: dict[str, Any] = Field(\n        ...,",
+        "detail": "ClinicApp-main.ClinicAI.app.schemas",
+        "documentation": {}
+    },
+    {
+        "label": "PredictionRequest",
+        "kind": 6,
+        "importPath": "ClinicApp-main.ClinicAI.app.schemas",
+        "description": "ClinicApp-main.ClinicAI.app.schemas",
+        "peekOfCode": "class PredictionRequest(BaseModel):\n    disease: DiseaseType = Field(..., description=\"Which disease to predict\")\n    data: dict[str, Any] = Field(\n        ...,\n        description=\"Patient feature key-value pairs. Keys depend on disease type.\",\n    )\n    @model_validator(mode=\"after\")\n    def validate_features(self) -> \"PredictionRequest\":\n        disease_name = self.disease.value\n        provided_keys = set(self.data.keys())",
+        "detail": "ClinicApp-main.ClinicAI.app.schemas",
+        "documentation": {}
+    },
+    {
+        "label": "PredictionResponse",
+        "kind": 6,
+        "importPath": "ClinicApp-main.ClinicAI.app.schemas",
+        "description": "ClinicApp-main.ClinicAI.app.schemas",
+        "peekOfCode": "class PredictionResponse(BaseModel):\n    disease:          DiseaseType\n    prediction:       int   = Field(..., description=\"0 = healthy, 1 = disease likely\")\n    probability:      float = Field(..., ge=0.0, le=1.0)\n    risk_level:       RiskLevel\n    risk_description: str\n    label:            str   = Field(..., description=\"Human-readable result\")\n    model_version:    str   = \"1.0.0\"\n# ── Health ─────────────────────────────────────────────────────────────────\nclass HealthResponse(BaseModel):",
+        "detail": "ClinicApp-main.ClinicAI.app.schemas",
+        "documentation": {}
+    },
+    {
+        "label": "HealthResponse",
+        "kind": 6,
+        "importPath": "ClinicApp-main.ClinicAI.app.schemas",
+        "description": "ClinicApp-main.ClinicAI.app.schemas",
+        "peekOfCode": "class HealthResponse(BaseModel):\n    status:        str\n    version:       str\n    models_loaded: list[str]",
+        "detail": "ClinicApp-main.ClinicAI.app.schemas",
+        "documentation": {}
+    },
+    {
+        "label": "REQUIRED_FEATURES",
+        "kind": 5,
+        "importPath": "ClinicApp-main.ClinicAI.app.schemas",
+        "description": "ClinicApp-main.ClinicAI.app.schemas",
+        "peekOfCode": "REQUIRED_FEATURES = {\n    \"diabetes\": {\"HbA1c_level\", \"blood_glucose_level\", \"age\", \"bmi\", \"smoking_history\", \"hypertension\", \"gender\", \"heart_disease\"},\n    \"kidney\": {\"age\", \"bp\", \"sg\", \"al\", \"su\", \"rbc\", \"pc\", \"pcc\", \"ba\", \"bgr\", \"bu\", \"sc\", \"sod\", \"pot\", \"hemo\", \"pcv\", \"wc\", \"rc\", \"htn\", \"dm\", \"cad\", \"appet\", \"pe\", \"ane\"},\n    \"heart\": {\"State\", \"Sex\", \"GeneralHealth\", \"PhysicalHealthDays\", \"MentalHealthDays\", \"LastCheckupTime\", \"PhysicalActivities\", \"SleepHours\", \"RemovedTeeth\", \"HadAngina\", \"HadStroke\", \"HadAsthma\", \"HadSkinCancer\", \"HadCOPD\", \"HadDepressiveDisorder\", \"HadKidneyDisease\", \"HadArthritis\", \"HadDiabetes\", \"DeafOrHardOfHearing\", \"BlindOrVisionDifficulty\", \"DifficultyConcentrating\", \"DifficultyWalking\", \"DifficultyDressingBathing\", \"DifficultyErrands\", \"SmokerStatus\", \"ECigaretteUsage\", \"ChestScan\", \"RaceEthnicityCategory\", \"AgeCategory\", \"HeightInMeters\", \"WeightInKilograms\", \"BMI\", \"AlcoholDrinkers\", \"HIVTesting\", \"FluVaxLast12\", \"PneumoVaxEver\", \"TetanusLast10Tdap\", \"HighRiskLastYear\", \"CovidPos\"}\n}\n# ── Enums ─────────────────────────────────────────────────────────────────\nclass DiseaseType(str, Enum):\n    diabetes = \"diabetes\"\n    heart    = \"heart\"\n    kidney   = \"kidney\"",
+        "detail": "ClinicApp-main.ClinicAI.app.schemas",
+        "documentation": {}
+    },
+    {
+        "label": "BASE_URL",
+        "kind": 5,
+        "importPath": "ClinicApp-main.ClinicAI.tests.test_all_api",
+        "description": "ClinicApp-main.ClinicAI.tests.test_all_api",
+        "peekOfCode": "BASE_URL = \"http://127.0.0.1:8000\"\nAPI_KEY  = \"clinic_secret_key_2024\"\nHEADERS  = {\"x-api-key\": API_KEY, \"Content-Type\": \"application/json\"}\n# ── Test Data ────────────────────────────────────────────────────────────\ntests = [\n    {\n        \"name\": \"DIABETES\",\n        \"payload\": {\n            \"disease\": \"diabetes\",\n            \"data\": {",
+        "detail": "ClinicApp-main.ClinicAI.tests.test_all_api",
+        "documentation": {}
+    },
+    {
+        "label": "tests",
+        "kind": 5,
+        "importPath": "ClinicApp-main.ClinicAI.tests.test_all_api",
+        "description": "ClinicApp-main.ClinicAI.tests.test_all_api",
+        "peekOfCode": "tests = [\n    {\n        \"name\": \"DIABETES\",\n        \"payload\": {\n            \"disease\": \"diabetes\",\n            \"data\": {\n                \"HbA1c_level\": 6.5,\n                \"blood_glucose_level\": 140,\n                \"age\": 45,\n                \"bmi\": 27.5,",
+        "detail": "ClinicApp-main.ClinicAI.tests.test_all_api",
+        "documentation": {}
+    },
+    {
+        "label": "passed",
+        "kind": 5,
+        "importPath": "ClinicApp-main.ClinicAI.tests.test_all_api",
+        "description": "ClinicApp-main.ClinicAI.tests.test_all_api",
+        "peekOfCode": "passed = 0\nfailed = 0\nfor test in tests:\n    print(f\"\\n{'─'*60}\")\n    print(f\"Testing: {test['name']}\")\n    print(f\"{'─'*60}\")\n    try:\n        r = requests.post(\n            f\"{BASE_URL}/api/v1/predict\",\n            headers=HEADERS,",
+        "detail": "ClinicApp-main.ClinicAI.tests.test_all_api",
+        "documentation": {}
+    },
+    {
+        "label": "failed",
+        "kind": 5,
+        "importPath": "ClinicApp-main.ClinicAI.tests.test_all_api",
+        "description": "ClinicApp-main.ClinicAI.tests.test_all_api",
+        "peekOfCode": "failed = 0\nfor test in tests:\n    print(f\"\\n{'─'*60}\")\n    print(f\"Testing: {test['name']}\")\n    print(f\"{'─'*60}\")\n    try:\n        r = requests.post(\n            f\"{BASE_URL}/api/v1/predict\",\n            headers=HEADERS,\n            json=test[\"payload\"]",
+        "detail": "ClinicApp-main.ClinicAI.tests.test_all_api",
+        "documentation": {}
+    },
+    {
+        "label": "test_heart_prediction",
+        "kind": 2,
+        "importPath": "ClinicApp-main.ClinicAI.tests.test_heart_api",
+        "description": "ClinicApp-main.ClinicAI.tests.test_heart_api",
+        "peekOfCode": "def test_heart_prediction():\n    # Use the port where the server is CURRENTLY running\n    url = \"http://127.0.0.1:8000/api/v1/predict\"\n    # Headers with required API Key\n    headers = {\n        \"x-api-key\": \"clinic_secret_key_2024\",\n        \"Content-Type\": \"application/json\"\n    }\n    # EXACT field names as defined in preprocessing.py and heart_2022_no_nans.csv\n    payload = {",
+        "detail": "ClinicApp-main.ClinicAI.tests.test_heart_api",
+        "documentation": {}
+    },
+    {
+        "label": "_Known",
+        "kind": 6,
+        "importPath": "ClinicApp-main.frontend.node_modules.flatted.python.flatted",
+        "description": "ClinicApp-main.frontend.node_modules.flatted.python.flatted",
+        "peekOfCode": "class _Known:\n    def __init__(self):\n        self.key = []\n        self.value = []\nclass _String:\n    def __init__(self, value):\n        self.value = value\ndef _array_keys(value):\n    for i in range(len(value)):\n        yield i",
+        "detail": "ClinicApp-main.frontend.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "_String",
+        "kind": 6,
+        "importPath": "ClinicApp-main.frontend.node_modules.flatted.python.flatted",
+        "description": "ClinicApp-main.frontend.node_modules.flatted.python.flatted",
+        "peekOfCode": "class _String:\n    def __init__(self, value):\n        self.value = value\ndef _array_keys(value):\n    for i in range(len(value)):\n        yield i\ndef _object_keys(value):\n    for key in value:\n        yield key\ndef _is_array(value):",
+        "detail": "ClinicApp-main.frontend.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "parse",
+        "kind": 2,
+        "importPath": "ClinicApp-main.frontend.node_modules.flatted.python.flatted",
+        "description": "ClinicApp-main.frontend.node_modules.flatted.python.flatted",
+        "peekOfCode": "def parse(value, *args, **kwargs):\n    json = _json.loads(value, *args, **kwargs)\n    wrapped = []\n    for value in json:\n        wrapped.append(_wrap(value))\n    input = []\n    for value in wrapped:\n        if isinstance(value, _String):\n            input.append(value.value)\n        else:",
+        "detail": "ClinicApp-main.frontend.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "stringify",
+        "kind": 2,
+        "importPath": "ClinicApp-main.frontend.node_modules.flatted.python.flatted",
+        "description": "ClinicApp-main.frontend.node_modules.flatted.python.flatted",
+        "peekOfCode": "def stringify(value, *args, **kwargs):\n    known = _Known()\n    input = []\n    output = []\n    i = int(_index(known, input, value))\n    while i < len(input):\n        output.append(_transform(known, input, input[i]))\n        i += 1\n    return _json.dumps(output, *args, **kwargs)",
+        "detail": "ClinicApp-main.frontend.node_modules.flatted.python.flatted",
+        "documentation": {}
+    }
+]
